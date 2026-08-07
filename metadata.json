@@ -1,0 +1,6 @@
+{
+  "name": "OriginalShare",
+  "description": "Zero-compression media sharing app delivering full original-quality photos and videos with SHA-256 integrity verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

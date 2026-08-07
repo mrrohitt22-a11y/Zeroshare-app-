@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Diamond / Shield Base -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,22 L84,36 L84,62 C84,78 54,90 54,90 C54,90 24,78 24,62 L24,36 Z" />
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,26 L78,38 L78,60 C78,73 54,84 54,84 C54,84 30,73 30,60 L30,38 Z" />
+    <!-- Checkmark and Raw Quality Star -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,64 L38,54 L42,50 L48,56 L66,38 L70,42 Z" />
+</vector>
